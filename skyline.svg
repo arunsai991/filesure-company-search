@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 240">
+<defs>
+<pattern id="windows" width="12" height="10" patternUnits="userSpaceOnUse"><path stroke="#70bcb3" d="M3 1v6m4-6v6" opacity=".55"/></pattern>
+<pattern id="floors" width="10" height="8" patternUnits="userSpaceOnUse"><path stroke="#80c7bb" d="M0 0h10"/></pattern>
+</defs>
+<circle cx="325" cy="123" r="97" fill="#99ead3" opacity=".13"/>
+<g stroke="#62a69e" fill="none"><path d="M76 101h91m-76-8h38m257-44h77m-55 9h65M61 169h433M272 50l6 3 6-5m-38 12 5 3 4-4"/>
+<g fill="#123f47"><path d="M16 215v-70h59v70M82 214v-93l43-15v108m294 0V93h41v121M180 210V87h30v120"/>
+<path d="M116 230V94l51-18 23 14v140m-23-154v154M287 228V59l46-28 30 18v179m-30-197v197M353 224V84l40-13 26 12v141m-26-153v155"/>
+<path fill="url(#windows)" d="M116 222V94l51-18v146m120 0V59l46-28v191m20 0V84l40-13v151"/>
+<path fill="url(#floors)" d="M203 224V107l59-25 42 24v118m-42-142v142M56 226v-91h78v91M385 228V121h94v107"/>
+</g></g></svg>

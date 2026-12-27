@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en-IN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Company search · FileSure demo</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="wrap bar">
+<strong><svg width="30" height="33" viewBox="0 0 30 33" aria-hidden="true"><path fill="#11685f" d="M1 1h28l-5 7H9v21l-8 3z"/><path fill="#26ae93" d="M12 12h12l-5 7h-7z"/></svg>FileSure</strong>
+<span>Sample directory</span>
+</div></header>
+<main>
+<section><div class="wrap hero">
+<h1>Company search</h1>
+<p>Find a company by its current name, former name or company number.</p>
+<form role="search">
+<label class="field"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input aria-label="Company name, former name or company number" placeholder="Search by name or CIN" id="query" autocomplete="off" spellcheck="false" enterkeyhint="search"></label>
+<button type="button" id="clear" aria-label="Clear search" hidden>×</button>
+<select id="state" aria-label="State"><option value="">All states</option></select>
+<select id="status" aria-label="Status"><option value="">All statuses</option></select>
+<button class="go">Search</button>
+</form>
+<div class="examples">Try <button>Aarohan Agro</button><button>Everline Foods</button><button>U63241UP2023PTC100000</button></div>
+</div></section>
+<div class="wrap results">
+<div class="bar"><h2 id="count" aria-live="polite"></h2><button id="reset" hidden>Reset all</button></div>
+<div id="panel">
+<div class="grid headings" aria-hidden="true"><span>Company &amp; CIN</span><span>State</span><span>Incorporated</span><span>Status</span></div>
+<div id="list"></div>
+</div>
+<nav aria-label="Results pages"><button id="prev">← Previous</button><span id="page"></span><button id="next">Next →</button></nav>
+</div>
+</main>
+<footer class="wrap">Demo using 600 fictional companies supplied by FileSure.</footer>
+<script src="data.js"></script><script src="search.js"></script><script src="app.js"></script>
+</html>
